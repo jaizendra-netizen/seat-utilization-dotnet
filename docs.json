@@ -1,0 +1,10 @@
+{
+  "name": "OneGTMLab.SeatUtilization",
+  "description": ".NET library and dotnet tool: seats paid against seats active per tool, unused seats and the monthly cost of them from figures you enter. Reads no vendor data.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
